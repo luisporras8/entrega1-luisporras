@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "title": "Camisa",
+    "description": "Algodón 100%",
+    "code": "SKU-001",
+    "price": 19.99,
+    "status": true,
+    "stock": 50,
+    "category": "ropa",
+    "thumbnails": [
+      "imgs/camisa.png"
+    ]
+  }
+]

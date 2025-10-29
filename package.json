@@ -1,0 +1,17 @@
+{
+  "name": "entrega1-api",
+  "version": "1.0.0",
+  "description": "API de productos y carritos (Node.js + Express) - Entrega N°1",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
